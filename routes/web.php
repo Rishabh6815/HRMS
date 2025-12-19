@@ -46,9 +46,9 @@ Route::view('/services', 'services')->name('services');
 Route::get('/projects', function () {
     $projects = [
         ['slug' => 'pearlshire-bond-enclave', 'title' => 'Pearlshire - Bond Enclave', 'image' => asset('images/projects/Spinneys-1.jpg'), 'category' => 'Commercial'],
-        ['slug' => 'community', 'title' => 'Community', 'image' => asset('images/projects/2024-10-09.webp'), 'category' => 'Residential'],
-        ['slug' => 'central-downtown', 'title' => 'The Central Downtown', 'image' => asset('images/projects/3.jpg'), 'category' => 'Commercial'],
-        ['slug' => 'samana-hills', 'title' => 'Samana Hills', 'image' => asset('images/projects/Nighet2.webp'), 'category' => 'Residential'],
+        ['slug' => 'Rijas-suites', 'title' => 'Rijas-suites', 'image' => asset('images/projects/Rijas 3.jpg'), 'category' => 'Residential'],
+        ['slug' => 'Oasis-tower2', 'title' => 'Osais-tower2', 'image' => asset('images/projects/Oasis-tower2'), 'category' => 'Commercial'],
+        ['slug' => 'Globecon', 'title' => 'Globecon', 'image' => asset('images/projects/Nighet2.webp'), 'category' => 'Residential'],
         ['slug' => 'private-villas', 'title' => 'Private Villas', 'image' => asset('images/projects/WhatsApp-Image-2023-03-07-at-13.24.42.jpeg'), 'category' => 'Luxury Homes'],
         ['slug' => 'plazzo-heights', 'title' => 'Plazzo Heights', 'image' => asset('images/projects/Plazzo_14.webp'), 'category' => 'Residential'],
         ['slug' => 'park-vista', 'title' => 'Park Vista', 'image' => asset('images/projects/2022-03-15.webp'), 'category' => 'Residential'],

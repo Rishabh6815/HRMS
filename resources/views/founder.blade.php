@@ -13,7 +13,7 @@
         'name' => 'Mr. Afzal Mehmood',
         'title' => 'Founder & Chairman',
         'experience' => '35+',
-        'photo' => asset('images/team/WhatsApp Image 2025-10-30 at 8.40.45 PM.jpeg'),
+        'photo' => asset('images/team/WhatsApp Image 2025-12-02 at 12.48.33 PM.jpeg'),
         'message' => 'We build more than structures — we build trust, legacy, and a future where excellence is the foundation of every project.',
         'companies' => [
             ['name'=>'Global Contracting','note'=>'Oversaw multiple high-end developments and operational excellence.'],

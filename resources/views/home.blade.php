@@ -673,7 +673,7 @@
     <div class="relative overflow-hidden rounded-3xl glass-dark h-80">
       <div class="absolute inset-0 overflow-hidden">
         <img src="{{ asset('images/projects/2024-10-09.webp') }}" 
-             alt="Community Project" 
+             alt="Rijas-suites Project" 
              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80"></div>
       </div>
@@ -683,7 +683,7 @@
       </div>
 
       <div class="absolute bottom-0 left-0 right-0 p-6 text-white transform transition-transform duration-500 group-hover:-translate-y-2">
-        <h3 class="text-xl font-bold mb-2">Community</h3>
+        <h3 class="text-xl font-bold mb-2">Rijas-suites</h3>
         <p class="text-gray-300 text-sm mb-4">A premium residential development emphasizing modern comfort, green living, and a connected community lifestyle.</p>
 
         <div class="flex items-center justify-between text-xs text-gray-400 mb-4">
@@ -698,7 +698,7 @@
         </div>
 
         <div class="flex items-center justify-between">
-          <a href="/projects/community" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 transition-colors text-sm font-semibold link-underline">
+          <a href="/projects/Rijas-suites" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 transition-colors text-sm font-semibold link-underline">
             View Case Study
             <svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
           </a>
@@ -715,7 +715,7 @@
     <div class="relative overflow-hidden rounded-3xl glass-dark h-80">
       <div class="absolute inset-0 overflow-hidden">
         <img src="{{ asset('images/projects/3.jpg') }}" 
-             alt="The Central Downtown" 
+             alt="Oasis Tower 2" 
              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80"></div>
       </div>
@@ -725,7 +725,7 @@
       </div>
 
       <div class="absolute bottom-0 left-0 right-0 p-6 text-white transform transition-transform duration-500 group-hover:-translate-y-2">
-        <h3 class="text-xl font-bold mb-2">The Central Downtown</h3>
+        <h3 class="text-xl font-bold mb-2">Oasis Tower 2</h3>
         <p class="text-gray-300 text-sm mb-4">A mixed-use urban development featuring retail and commercial excellence in Dubai’s heart.</p>
 
         <div class="flex items-center justify-between text-xs text-gray-400 mb-4">
@@ -740,7 +740,7 @@
         </div>
 
         <div class="flex items-center justify-between">
-          <a href="/projects/the-central-downtown" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 transition-colors text-sm font-semibold link-underline">
+          <a href="/projects/Oasis-tower2" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 transition-colors text-sm font-semibold link-underline">
             View Case Study
             <svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
           </a>
@@ -852,9 +852,9 @@ const projectData = {
   },
 
   2: {
-    title: "Community",
+    title: "Rijas-suites",
     category: "Residential",
-    image: "{{ asset('images/projects/2024-10-09.webp') }}",
+    image: "{{ asset('images/projects/Rijas 3.jpg') }}",
     description: "A premium residential development offering contemporary living with a focus on comfort, community, and sustainability. The project integrates green spaces, modern architecture, and smart amenities for an elevated lifestyle.",
     details: {
       duration: "20 Months",
@@ -872,10 +872,10 @@ const projectData = {
   },
 
   3: {
-    title: "The Central Downtown",
+    title: "Oasis Tower 2",
     category: "Commercial",
     image: "{{ asset('images/projects/3.jpg') }}",
-    description: "A landmark mixed-use development featuring premium retail and commercial spaces. The Central Downtown blends luxury design with functional urban architecture, establishing a benchmark in Dubai’s growing skyline.",
+    description: "A landmark mixed-use development featuring premium retail and commercial spaces. The Oasis Tower blends luxury design with functional urban architecture, establishing a benchmark in Dubai’s growing skyline.",
     details: {
       duration: "24 Months",
       budget: "AED 120M",

@@ -11,9 +11,9 @@
 @php
   $featured = [
     ['slug' => 'pearlshire-bond-enclave', 'title' => 'Pearlshire - Bond Enclave', 'category' => 'Commercial', 'image' => asset('images/projects/Front View.jpg')],
-    ['slug' => 'community', 'title' => 'Community', 'category' => 'Residential', 'image' => asset('images/projects/2024-10-09.webp')],
-    ['slug' => 'central-downtown', 'title' => 'The Central Downtown', 'category' => 'Commercial', 'image' => asset('images/projects/3.jpg')],
-    ['slug' => 'samana-hills', 'title' => 'Samana Hills', 'category' => 'Residential', 'image' => asset('images/projects/Nighet2.webp')],
+    ['slug' => 'Rijas-suites', 'title' => 'Rijas-suites', 'category' => 'Residential', 'image' => asset('images/projects/Rijas 3.jpg')],
+    ['slug' => 'Oasis-tower2', 'title' => 'Oasis-tower 2', 'category' => 'Commercial', 'image' => asset('images/projects/oasis 1.jpg')],
+    ['slug' => 'Globecon', 'title' => 'Globecon', 'category' => 'Residential', 'image' => asset('images/projects/Nighet2.webp')],
     ['slug' => 'private-villas', 'title' => 'Private Villas', 'category' => 'Luxury Homes', 'image' => asset('images/projects/WhatsApp-Image-2023-03-07-at-13.24.42.jpeg')],
     ['slug' => 'plazzo-heights', 'title' => 'Plazzo Heights', 'category' => 'Residential', 'image' => asset('images/projects/Plazzo_14.webp')],
     ['slug' => 'park-vista', 'title' => 'Park Vista', 'category' => 'Residential', 'image' => asset('images/projects/2022-03-15.webp')],
